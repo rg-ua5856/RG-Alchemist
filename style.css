@@ -3,3 +3,5 @@
 header img{width:min(220px,65vw);border-radius:18px;box-shadow:0 0 30px #168bff44}#games img{aspect-ratio:1;object-fit:contain;border-radius:9px}#games button{display:flex;flex-direction:column;align-items:center;gap:9px;min-width:0;background:linear-gradient(145deg,#172d49,#080f1e);border:1px solid #8ba6c7;padding:8px;line-height:1.4} @media(min-width:650px){#games{grid-template-columns:repeat(3,minmax(0,1fr))}}
 #games button:first-child{font-size:clamp(9px,2.65vw,15px);white-space:nowrap;letter-spacing:-.35px;padding-inline:4px}
 @media(max-width:360px){#games button:first-child{font-size:8.5px}}
+
+#analysis{position:relative;isolation:isolate;overflow:hidden;min-height:560px}#analysis::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#05101d88,#05101de8),var(--game-bg);background-size:cover;background-position:center top}#modePicker,#autoPanel,#values,#result{background:#08182bd9;border:1px solid #809ab7;border-radius:14px;padding:16px;margin-top:14px}#modePicker button,#autoStart{width:100%}.rank{padding:12px 4px;border-bottom:1px solid #60758d;font-variant-numeric:tabular-nums;font-size:clamp(12px,3.4vw,16px)}
